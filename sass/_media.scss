@@ -1,0 +1,9 @@
+@media(max-width: 600px){
+    .container{
+        flex-direction: column;
+    }
+    .slidebar{
+        width: 100px;
+        text-align: center;
+    }
+}

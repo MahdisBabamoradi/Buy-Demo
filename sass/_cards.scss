@@ -1,0 +1,19 @@
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.card{
+    flex: 1;
+    background-color: rgb(153, 152, 152);
+    color: whitesmoke;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+    text-align: center;
+
+    h3{
+        color: rgb(26, 21, 21);
+        margin-bottom: 10px;
+    }
+}

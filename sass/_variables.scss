@@ -1,0 +1,21 @@
+// $theme selector:'dark' or 'light'
+$theme:dark;
+// $Define color palettes
+$light-theme:(
+    bg:#ffffff,
+    text:#c6daed,
+    primary:#6a6b6e,
+    card:#f8f9fa
+);
+$dark-theme:(
+    bg:#ffffff,
+    text:#9ba3ab,
+    primary:#313339,
+    card:#4a4747
+);
+$fsize: (
+    f-xl:3rem,
+    f-l:2rem,
+    f-m:1rem,
+    f-s:0.5rem
+);
